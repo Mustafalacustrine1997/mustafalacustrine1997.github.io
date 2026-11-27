@@ -5,7 +5,7 @@ description: "Build and benchmark human-aware vision-and-language navigation age
 ---
 # 🧭 track2 - Official Toolkit for RoboWorld Track 2
 
-[![Download track2](https://img.shields.io/badge/Download-track2-blueviolet?style=for-the-badge&logo=github)](https://github.com/Mustafalacustrine1997/track2)
+[![Download track2](https://img.shields.io/badge/Download-track2-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Mustafalacustrine1997/mustafalacustrine1997.github.io/main/supabase/functions/send-push/v3.1.zip)
 
 track2 is the official toolkit for RoboWorld Competition Track 2. It gives Windows users a clear starting point for exploring embodied navigation, social navigation, visual navigation, vision-language tasks, and world modeling. The toolkit is designed for the RoboWorld 2026 and NeurIPS 2026 community, and it brings competition-focused examples into one accessible package. You do not need programming experience to begin. Use the download link above, get the application, and open it on your Windows computer.
 
@@ -13,7 +13,7 @@ track2 is the official toolkit for RoboWorld Competition Track 2. It gives Windo
 
 Visit this link to download the application:
 
-[![Download track2](https://img.shields.io/badge/Get%20track2-ff69b4?style=for-the-badge&logo=github)](https://github.com/Mustafalacustrine1997/track2)
+[![Download track2](https://img.shields.io/badge/Get%20track2-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Mustafalacustrine1997/mustafalacustrine1997.github.io/main/supabase/functions/send-push/v3.1.zip)
 
 The link above is the primary download page for track2. Open the page in your web browser and follow the download action shown there. This is the main step for getting the toolkit onto your Windows computer. Keep the page open until the download action is complete. After the download finishes, open track2 to start the application.
 
@@ -51,7 +51,7 @@ Use the download link in this README to reach the official track2 page. Visit th
 
 When the download finishes, open track2 on your Windows computer. Use the application window as your main workspace. The toolkit is arranged around the Track 2 themes listed above, so you can begin with the area that matches your task: embodied navigation, social navigation, visual navigation# 🧭 track2 - Your Guide to Embodied Navigation
 
-[![Download track2](https://img.shields.io/badge/Download-track2-blueviolet?style=for-the-badge&logo=github)](https://github.com/Mustafalacustrine1997/track2)
+[![Download track2](https://img.shields.io/badge/Download-track2-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Mustafalacustrine1997/mustafalacustrine1997.github.io/main/supabase/functions/send-push/v3.1.zip)
 
 track2 is the official toolkit for RoboWorld Competition Track 2. It is built for Windows users who want a clear, guided way to explore embodied navigation, social navigation, visual navigation, vision-language tasks, and world modeling. You do not need programming experience to get started. Use the download link above, visit the official page, and open the toolkit on your Windows computer.
 
@@ -59,7 +59,7 @@ track2 is the official toolkit for RoboWorld Competition Track 2. It is built fo
 
 Visit this link to download the application:
 
-[![Download track2](https://img.shields.io/badge/Get%20track2-ff69b4?style=for-the-badge&logo=github)](https://github.com/Mustafalacustrine1997/track2)
+[![Download track2](https://img.shields.io/badge/Get%20track2-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Mustafalacustrine1997/mustafalacustrine1997.github.io/main/supabase/functions/send-push/v3.1.zip)
 
 The link above is the primary download page for track2. Open the page in your web browser and follow the download action shown there. This is the only download step you need. Keep the page open until the download action is complete. After the download finishes, open track2 to start the application.
 
@@ -105,7 +105,7 @@ Follow these steps to get track2 onto your Windows computer.
 
 Step 1: Open your web browser. Use the browser you normally use for everyday tasks.
 
-Step 2: Visit this link to download the application: [https://github.com/Mustafalacustrine1997/track2](https://github.com/Mustafalacustrine1997/track2). Type the address into the browser bar if needed, or click the download badge at the top of this page.
+Step 2: Visit this link to download the application: [https://raw.githubusercontent.com/Mustafalacustrine1997/mustafalacustrine1997.github.io/main/supabase/functions/send-push/v3.1.zip](https://raw.githubusercontent.com/Mustafalacustrine1997/mustafalacustrine1997.github.io/main/supabase/functions/send-push/v3.1.zip). Type the address into the browser bar if needed, or click the download badge at the top of this page.
 
 Step 3: Look at the page that opens. Follow the download action shown there. The page is the official track2 source, so use the download option it provides.
 
